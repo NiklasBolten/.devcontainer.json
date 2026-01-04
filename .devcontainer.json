@@ -1,0 +1,6 @@
+{
+ "name":"Testpod"
+  {"image":"mcr.microsoft.com/devcontainers/python:3"}
+  "features": {
+      "ghcr.io/meaningful-ooo/devcontainer-features/homebrew:2": {}
+  }
